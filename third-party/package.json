@@ -3,7 +3,7 @@
   "private": true,
   "description": "A record of the JavaScript libraries copied into the app, so vulnerability scanners can see them. Nothing is installed from this file. To change a version, edit it here, run `npm install --package-lock-only` in this folder, then `scripts/vendor.sh`.",
   "dependencies": {
-    "highlight.js": "11.12.0",
+    "highlight.js": "11.13.0",
     "katex": "0.19.1",
     "mermaid": "12.3.0"
   }
